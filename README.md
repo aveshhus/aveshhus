@@ -1,7 +1,7 @@
 <!-- Animated Header -->
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:0066FF&height=220&section=header&text=Ash%20%7C%20Full%20Stack%20Developer&fontSize=40&fontAlignY=40&animation=fadeIn&fontColor=ffffff"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:0066FF&height=220&section=header&text=Avesh%20Husain%20%7C%20Full%20Stack%20Developer&fontSize=40&fontAlignY=40&animation=fadeIn&fontColor=ffffff"/>
 </p>
 
 ---
@@ -9,28 +9,28 @@
 # 👋 Hello World, I am Avesh Hussain
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=Full+Stack+Developer;WordPress+Architect;React+%7C+Next.js+%7C+MERN+Developer;AI+Automation+Builder;10%2B+Years+Building+Web+Platforms" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=Full+Stack+Developer;WordPress+Architect;React+%7C+Next.js+%7C+MERN+Developer;AI+Automation+Builder;10%2B+Years+Building+Scalable+Web+Platforms" />
 </p>
 
 ---
 
 # 👨‍💻 About Me
 
-Full-Stack Developer with **10+ years experience** building scalable web platforms.
+Full-Stack Developer with **10+ years experience** building scalable digital platforms.
 
-Started with **WordPress engineering**, now building **modern applications using MERN, React, Next.js and AI automation systems.**
+Started with **WordPress engineering and SEO-optimized websites**, and now building **modern applications using MERN, React, Next.js and AI automation tools.**
 
-Focused on:
+Focused on building:
 
-• High-performance websites
+• High-performance web applications
 • Clean UI / UX architecture
 • SEO-optimized platforms
-• AI-powered SaaS systems
-• Scalable infrastructure
+• AI-driven SaaS systems
+• Scalable backend infrastructure
 
 ---
 
-# 🧠 3D Tech Stack
+# ⚡ Tech Stack
 
 <p align="center">
 
@@ -54,9 +54,9 @@ Focused on:
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=aveshhus&show_icons=true&theme=tokyonight"/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=aveshhus&theme=tokyonight"/>
 
 </p>
 
@@ -66,7 +66,7 @@ Focused on:
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aveshhus&layout=compact&theme=tokyonight"/>
 
 </p>
 
@@ -76,7 +76,7 @@ Focused on:
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aveshhus&theme=tokyo-night"/>
 
 </p>
 
@@ -86,13 +86,13 @@ Focused on:
 
 🚀 WordPress Platform Engineering
 🚀 MERN Stack Applications
-🚀 React & Next.js Frontends
-🚀 AI Automation Tools
+🚀 React & Next.js Development
+🚀 AI Automation Systems
 🚀 SaaS Product Development
 
 ---
 
-# 🤝 Connect
+# 🤝 Connect With Me
 
 <p align="center">
 
@@ -100,7 +100,7 @@ Focused on:
 <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="#">
+<a href="https://github.com/aveshhus">
 <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"/>
 </a>
 
@@ -112,11 +112,12 @@ Focused on:
 
 ---
 
-⭐ **Star repositories if you like the projects**
+⭐ **Star repositories if you like my work**
 
 <p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0066FF,100:00F7FF&height=120&section=footer"/>
 </p>
+
 
 
 <!--
